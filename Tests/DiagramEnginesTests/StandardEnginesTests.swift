@@ -168,10 +168,12 @@ struct StandardEnginesTests {
             let request = DiagramRequest(language: language, source: source, style: Self.documentStyle)
             let artwork = try await registry.render(request)
             #expect(artwork.svg != plain.svg, "\(language) ignored the style")
-            let svg = try #require(artwork.svg, "\(language) drew no SVG").lowercased()
-            let ink = ["#1d2b3a", "rgb(29,43,58)", "rgb(29, 43, 58)"]
-            let line = ["#7a8794", "rgb(122,135,148)", "rgb(122, 135, 148)"]
-            let accent = ["#0b6e75", "rgb(11,110,117)", "rgb(11, 110, 117)"]
+            // Engines write colors as hex, rgb(…) or rgba(…, 1) (AntV G2).
+            let svg = try #require(artwork.svg, "\(language) drew no SVG")
+                .lowercased().replacingOccurrences(of: " ", with: "")
+            let ink = ["#1d2b3a", "(29,43,58"]
+            let line = ["#7a8794", "(122,135,148"]
+            let accent = ["#0b6e75", "(11,110,117"]
             #expect((ink + line + accent).contains { svg.contains($0) }, "\(language) shows none of the style colors")
         }
     }
