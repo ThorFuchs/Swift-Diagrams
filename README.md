@@ -31,7 +31,7 @@ security model and limits.
 Add the package to `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/ThorFuchs/Swift-Diagrams.git", .upToNextMinor(from: "0.3.0")),
+.package(url: "https://github.com/ThorFuchs/Swift-Diagrams.git", .upToNextMinor(from: "0.4.0")),
 ```
 
 and add `DiagramEngines` to an app target, or only `Diagrams` to a package
