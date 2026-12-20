@@ -1,4 +1,12 @@
-# Swift-Diagrams
+<!-- swift-banner:start -->
+<h1 align="center" id="swift-diagrams">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/Identity/compact/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/Identity/compact/light.svg">
+    <img alt="Swift Diagrams" src="docs/Identity/compact/light.png" width="100%">
+  </picture>
+</h1>
+<!-- swift-banner:end -->
 
 [![Version](https://img.shields.io/github/v/tag/ThorFuchs/Swift-Diagrams?sort=semver&filter=%21bridge-%2A&label=version)](https://github.com/ThorFuchs/Swift-Diagrams/tags)
 [![CI](https://github.com/ThorFuchs/Swift-Diagrams/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ThorFuchs/Swift-Diagrams/actions/workflows/ci.yml)
