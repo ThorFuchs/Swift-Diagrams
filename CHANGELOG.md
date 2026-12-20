@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 (2026-12-19)
 
 - Diagrams take on the document style: the adapters map `DiagramRequest.style`
   (Swift-DiagramKit 0.3.1: font, ink, background, line and accent color, data
