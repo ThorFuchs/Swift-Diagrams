@@ -14,6 +14,12 @@
 [![Platforms](https://img.shields.io/badge/platforms-macOS%2015%20%7C%20iOS%2018%20%7C%20visionOS%202-lightgrey.svg)](#requirements)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
+> [!IMPORTANT]
+> **Development goes on in [Swift-Diagram-Engine](https://github.com/ThorFuchs/Swift-Diagram-Engine).** It has the
+> same products `Diagrams`, `DiagramEngines`, `DiagramCatalog` and `DiagramProjection`, with newer engines and many
+> more diagram types. The released versions of this package stay available; the catalogue here is an old copy and no
+> longer changes.
+
 One Swift API for the diagram engines of the Swift diagram family. Swift-Diagrams
 routes a diagram's source to the engine for its language and returns the same
 artwork for all of them: one vector PDF page, the engine's SVG, the size in
