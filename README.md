@@ -15,6 +15,7 @@
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 
 > [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
 > **Development goes on in [Swift-Diagram-Engine](https://github.com/ThorFuchs/Swift-Diagram-Engine).** It has the
 > same products `Diagrams`, `DiagramEngines`, `DiagramCatalog` and `DiagramProjection`, with newer engines and many
 > more diagram types. The released versions of this package stay available; the catalogue here is an old copy and no
